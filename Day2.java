@@ -42,7 +42,7 @@ public class Day2 {
         }
 
         if (next_index > way_index) {
-            distance = next_index - way_index;
+            distance = (next_index + 1) - (way_index + 1);
         } else if (next_index == way_index) {
             distance = 6;
         } else if (next_index < way_index) {
