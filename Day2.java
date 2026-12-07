@@ -17,7 +17,7 @@ public class Day2 {
             pos = (pos + 1) % order.length;
             //this gets stuck in an infinite loop
             try {
-                while (order[pos] != path[i]) {
+                while (!order[pos].equals(path[i])) {
                     pos = (pos + 1) % order.length;
                     distance += 1;
                 }
